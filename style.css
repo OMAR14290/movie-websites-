@@ -1,0 +1,399 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+body{
+
+  background: linear-gradient(
+    270deg,
+    rgb(8, 6, 45),
+    rgb(30, 25, 90),
+    rgb(0, 0, 0)
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+   
+
+.header{
+    padding: 25px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    margin-right: 30px;
+    gap: 5rem;
+    margin-top: 10px;
+}
+.navbar ul{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 10px;
+    margin-right: 23px;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.navbar a:hover{
+    color: rgb(50, 50, 223);
+}
+.logo img{
+    transform: 0.4s ;
+}
+.logo:hover{
+     transform: scale(1.2);
+}
+.navbar-input input{
+    padding: 10px;
+    background-color: rgb(12, 9, 65);
+    color: white;
+    border-radius: 23px;
+    border: none;
+    outline: none;
+    width: 200px;
+}
+
+.navbar-btn button{
+    padding: 15px ;
+    width: 90px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.navbar-btn button:hover{
+    color: rgb(50, 50, 223);
+    cursor: pointer;
+}
+.navbar-input img{
+    position: relative;
+    right: 30px;
+    top: 7px;
+}
+.navbar-btn img{
+     position: relative;
+    right: 10px;
+    top: 7px;
+}
+.banner{
+   
+   padding: 100px;
+   color: white;
+   overflow: hidden;
+}
+.banner img{
+    display: flex;
+    position: relative;
+    left: 50px;
+    bottom: 80px;
+    border-radius: 50px;
+    transition: 0.3s ease-out;
+    overflow: hidden;
+    
+}
+.banner img:hover{
+   transform: scale(1.02);
+}
+    
+
+.titles{
+    display: flex;
+    gap: 1rem;
+    font-size: 20px;
+    margin-left: 80px;
+    position: relative;
+    bottom: 260px;
+}
+.banner h1{
+    font-size: 50px;
+    margin-left: 80px;
+    position: relative;
+    bottom: 250px;
+}
+span{
+    background-color: rgb(26, 26, 173);
+    padding: 10px;
+    border-radius: 23px;
+}
+.main{
+    background-color:  rgb(18, 16, 84);
+    max-width: 70%;
+     margin-left: 15%;
+     margin-bottom: 100px;
+    height: 100px;
+    position: relative;
+    bottom: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    padding-left: 40px;
+    padding-right: 30px;
+    padding: 10px;
+    border-radius: 23px;
+}
+.main select{
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    margin: 5px;
+    outline: none;
+}
+ option{
+    color: white;
+    background-color: rgb(17, 17, 114);
+}
+.category-btn{
+    background-color: rgb(22, 22, 94);
+    padding: 10px;
+    border-radius: 20px;
+    
+}
+.category-btn button{
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    border: none;
+    margin: 10px;
+    font-size: 17px;
+}
+
+.topmovies{
+      position: relative;
+      bottom: 220px;
+      padding: 100px;
+      color: white;
+      
+}
+.topmovies img{
+    height: 400px;
+    width: 240px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+.topmovies h3:hover{
+     
+     color: rgb(80, 80, 210);
+}
+.topmovies img:hover{
+    transform: scale(1.03);
+    filter: blur(5px);
+}
+.topmovies h3{
+    font-size: 23px;
+    transition: 0.3s ;
+}
+
+.cont {
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px;
+     grid-template-rows: 500px 500px 500px 500px;
+}
+.LOAD{
+    width: 380%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+}
+.LOAD button{
+    width: 200px;
+    height: 80px;
+    border-radius: 23px;
+    background-color: rgb(23, 23, 93);
+    color: white;
+    font-size: 23px;
+    border: none;
+    cursor: pointer;
+}
+.LOAD button:hover{
+     background-color:  rgb(34, 34, 125);
+}
+.cc{
+    position: relative;
+    bottom: 700px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+.smiya{
+    font-size: 23px;
+    color: white;
+    margin-bottom: 30px;
+}
+.img-card img{
+    height: 160px;
+    width: 300px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.div{
+    display: flex;
+    gap: 1rem;
+}
+.dov{
+    display: flex;
+    gap: 1rem;
+}
+.img-card p {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.4s ease;
+}
+.img-card img,  .img-card p:hover{
+    transform: scale(1.03);
+    color: blue;
+}
+footer{
+    padding: 100px;
+    position: relative;
+    bottom: 200px;
+    width: 100%;
+    background-color: rgb(6, 6, 55);
+    font-size: 20px;
+    color: white;
+    
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    transition: all 0.3s;
+}
+.div-2 h3{
+    font-size: 30px;
+    margin-bottom: 5px;
+    transition:  0.3s;
+    cursor: pointer;
+}
+.div-2 p{
+
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+.div-2 h3:hover, .div-2 p:hover{
+    color: blue;
+}
+.copyright{
+    font-size: 20px;
+    color: wheat;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: c;
+    transition: 0.2s ease;
+}
+.copyright div{
+    display: flex;
+    gap: 1rem;
+}
+.copyright h4:hover, .copyright p:hover{
+    color: rgb(60, 60, 216);
+}
+.watch-cont img{
+    padding: 10px;
+    width: 100%;
+    height: 550px;
+    border-radius: 20px;
+    margin-top: 10px;
+    
+}
+.watch-cont {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+.watch-cont div{
+    position: relative;
+    bottom: 450px;
+    padding: 30px;
+    font-size: 40px;
+    color: red;
+}
+.watch-cont button{
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-weight: 900;
+    width: 200px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3s ease-in;
+    
+}
+
+.watch-cont span {
+    background: transparent;
+    text-shadow: 4px 20px 6px  black;
+}
+.watch-cont .btn{
+    background: transparent;
+    border: 3px solid red;
+    border-radius: 14px;
+    color: black;
+    transition: 0.2s ease-in;
+}
+.watch-cont button:hover{
+     border: 3px dashed red;
+    background-color: transparent;
+   
+    border-radius: 14px;
+    color: black;
+}
+.watch-cont .btn:hover{
+     background-color: red;
+     color: white;
+}
+iframe{
+    padding: 20px;
+   position: relative;
+   bottom: 200px;
+}
+
+
+.cc{
+    display: none;
+}
+.category-btn button:hover{
+    cursor: pointer;
+    color: rgb(16, 16, 211);
+    background-color: rgb(14, 14, 85);
+    border-radius: 10px;
+    padding: 2px;
+}
